@@ -1,0 +1,13 @@
+# Maven
+target/
+
+# Secrets / environnement local (NE PAS committer)
+.env
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
